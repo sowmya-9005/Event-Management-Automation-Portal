@@ -1,0 +1,119 @@
+/* Shared plain CSS for buttons, badges, and info banners */
+
+:root {
+  --btn-bg: #ee5a24;
+  --btn-bg-hover: #f06a3a;
+  --btn-text: #ffffff;
+  --badge-pending: #f59e0b;
+  --badge-approved: #10b981;
+  --badge-rejected: #ef4444;
+  --banner-bg: rgba(255, 255, 255, 0.07);
+  --banner-border: rgba(255, 255, 255, 0.18);
+  --chip-bg: #1f2937;
+  --chip-text: #e5e7eb;
+  --muted: #9ca3af;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.08s ease, box-shadow 0.2s ease;
+}
+
+.btn:active { transform: translateY(1px); }
+
+.btn-primary {
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  box-shadow: 0 6px 16px rgba(238, 90, 36, 0.35);
+}
+
+.btn-primary:hover { background: var(--btn-bg-hover); }
+
+/* Status badges */
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  line-height: 1;
+  padding: 6px 8px;
+  border-radius: 999px;
+  color: #fff;
+}
+.badge.pending { background: var(--badge-pending); }
+.badge.approved { background: var(--badge-approved); }
+.badge.rejected { background: var(--badge-rejected); }
+
+/* Info banner */
+.info-banner {
+  margin: 12px 0 18px;
+  padding: 12px 14px;
+  background: var(--banner-bg);
+  border: 1px solid var(--banner-border);
+  border-radius: 12px;
+}
+
+/* Actions row */
+.org-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+/* Centralized dashboard helpers */
+.cd-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.cd-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  font-size: 12px;
+}
+
+.cd-search {
+  min-width: 260px;
+  max-width: 420px;
+}
+
+.cd-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.cd-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.cd-stats {
+  display: flex;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}

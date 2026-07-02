@@ -1,0 +1,93 @@
+/* OrganizerDashboard.css - plain CSS */
+
+:root {
+  --bg-1: #0f172a; /* slate-900 */
+  --bg-2: #111827; /* gray-900 */
+  --card: #1f2937; /* gray-800 */
+  --card-hover: #374151; /* gray-700 */
+  --text: #e5e7eb; /* gray-200 */
+  --muted: #9ca3af; /* gray-400 */
+  --accent: #ee5a24; /* warm accent */
+  --ring: rgba(255,255,255,0.35);
+}
+
+/* Page */
+.org-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--bg-1), var(--bg-2));
+  color: var(--text);
+  padding: 32px 16px;
+}
+
+.org-title {
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 800;
+  text-align: center;
+  margin: 0 0 28px;
+}
+
+.org-section-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 24px 0 12px;
+}
+
+/* Table wrapper */
+.table-wrap {
+  border-radius: 16px;
+  background: rgba(31, 41, 55, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 16px;
+}
+
+/* Approved grid */
+.approved-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.approved-card {
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+}
+
+.approved-card:hover {
+  background: var(--card-hover);
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+.approved-card:focus-visible {
+  box-shadow: 0 0 0 3px var(--ring);
+}
+
+.approved-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.approved-card-meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.approved-card-cta {
+  margin-top: 6px;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Helpers */
+.org-text-muted { color: var(--muted); }
+.org-center { text-align: center; margin-top: 48px; }

@@ -1,0 +1,69 @@
+/* Make header full width and stick to top */
+/* TopNav.css */
+.topnav-header {
+  position: fixed;   /* fixed at top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;      /* header height */
+  background-color: #44395a;
+  color: #FFD700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Project Name on the left */
+.brand-name {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+/* Navigation links on the right */
+.topnav {
+  display: flex;
+  gap: 25px;
+}
+
+/* Individual link styling */
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hover effect */
+
+
+/* Active link indicator */
+.nav-link.active {
+  border-bottom: 3px solid #FFD700;
+  color: white;
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .topnav-header {
+    padding: 0 20px;
+  }
+  .brand-name {
+    font-size: 24px;
+  }
+  .topnav {
+    gap: 15px;
+  }
+  .nav-link {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+}
+}
